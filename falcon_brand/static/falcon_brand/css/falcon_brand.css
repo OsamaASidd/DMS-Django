@@ -1,0 +1,814 @@
+/* ==========================================================================
+   Falcon-i Document Management System — Official Corporate Brand Stylesheet
+   Website Reference: https://falconitracking.com
+   Version: 7.0.0
+   ========================================================================== */
+
+:root {
+    /* Falcon-i Signature Orange */
+    --fi-orange: #F16021;
+    --fi-orange-hover: #D84E12;
+    --fi-orange-dark: #BF3E07;
+    --fi-orange-light: #FF773D;
+    --fi-orange-subtle: #FFF3EC;
+    --fi-orange-glow: rgba(241, 96, 33, 0.20);
+    --fi-orange-glow-strong: rgba(241, 96, 33, 0.40);
+
+    /* Midnight Slate */
+    --fi-sidebar-bg: #1B1B28;
+    --fi-sidebar-hover: #262638;
+    --fi-charcoal-900: #14141E;
+    --fi-charcoal-800: #1B1B28;
+    --fi-charcoal-700: #2C2C3D;
+    --fi-charcoal-600: #36364A;
+    --fi-charcoal-500: #555568;
+    --fi-charcoal-400: #666674;
+
+    /* Light Blue Input Tint */
+    --fi-input-bg: #EDF3FB;
+    --fi-input-focus-bg: #F4F8FD;
+
+    /* Neutrals */
+    --fi-white: #FFFFFF;
+    --fi-body-bg: #F2F3F8;
+    --fi-gray-50: #F8FAFC;
+    --fi-gray-100: #F2F3F8;
+    --fi-gray-200: #E5E7EB;
+    --fi-gray-300: #D1D5DB;
+    --fi-gray-400: #9CA3AF;
+    --fi-gray-500: #6B7280;
+    --fi-gray-600: #4B5563;
+    --fi-gray-700: #374151;
+    --fi-gray-800: #1F2937;
+
+    /* Functional */
+    --fi-success: #10B981;
+    --fi-warning: #F59E0B;
+    --fi-danger: #EF4444;
+    --fi-info: #F16021;
+
+    /* Radius */
+    --fi-radius-sm: 6px;
+    --fi-radius-md: 10px;
+    --fi-radius-lg: 14px;
+    --fi-radius-xl: 20px;
+    --fi-radius-pill: 50px;
+
+    /* Font */
+    --fi-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --fi-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --------------------------------------------------------------------------
+   Global Reset & Typography
+   -------------------------------------------------------------------------- */
+body {
+    font-family: var(--fi-font-family) !important;
+    background-color: var(--fi-body-bg) !important;
+    color: var(--fi-charcoal-700) !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: var(--fi-font-family) !important;
+    font-weight: 700 !important;
+    color: var(--fi-charcoal-800) !important;
+    letter-spacing: -0.02em !important;
+}
+
+/* ==========================================================================
+   LOGIN PAGE — Exact Clean Split-Layout matching reference
+   ========================================================================== */
+#body-plain {
+    min-height: 100vh !important;
+    background: #FFFFFF !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 2.5rem 1.5rem !important;
+    position: relative !important;
+}
+
+#body-plain .row {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    justify-content: center !important;
+}
+
+#body-plain .row > [class*="col-"] {
+    width: 100% !important;
+    max-width: 1150px !important;
+    margin: 0 auto !important;
+    flex: 0 0 100% !important;
+}
+
+#body-plain .card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#body-plain .card-body {
+    display: flex !important;
+    flex-direction: row-reverse !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 4rem !important;
+    padding: 1rem 0 !important;
+}
+
+/* Left Column: Form */
+#body-plain .content.login {
+    flex: 1 1 45% !important;
+    max-width: 480px !important;
+    padding: 0 !important;
+}
+
+/* Right Column: Hero Illustration */
+#authentication-login-image-wrapper {
+    flex: 1 1 55% !important;
+    max-width: 600px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    text-align: center !important;
+    box-shadow: none !important;
+}
+
+#authentication-login-image-top {
+    content: url('/static/falcon_brand/img/login-header.jpg') !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 480px !important;
+    object-fit: contain !important;
+    display: block !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+}
+
+/* Heading: 'Welcome to Falcon-i EDMS' */
+.falcon-crm-heading {
+    font-size: 2.3rem !important;
+    font-weight: 800 !important;
+    color: var(--fi-charcoal-800) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.03em !important;
+}
+
+.falcon-crm-heading span {
+    color: var(--fi-charcoal-800) !important;
+}
+
+/* Input Fields (Ice-blue fill with orange underline) */
+#body-plain .form-control {
+    background-color: var(--fi-input-bg) !important;
+    border: none !important;
+    border-bottom: 2px solid var(--fi-orange) !important;
+    border-radius: 4px 4px 0 0 !important;
+    padding: 0.8rem 1rem !important;
+    font-size: 0.95rem !important;
+    color: var(--fi-charcoal-800) !important;
+    font-weight: 500 !important;
+    transition: var(--fi-transition) !important;
+    margin-bottom: 0.35rem !important;
+}
+
+#body-plain .form-control:focus {
+    background-color: var(--fi-input-focus-bg) !important;
+    border-bottom: 2.5px solid var(--fi-orange-hover) !important;
+    box-shadow: 0 2px 8px var(--fi-orange-glow) !important;
+    outline: none !important;
+}
+
+#body-plain label {
+    font-weight: 600 !important;
+    font-size: 0.82rem !important;
+    color: var(--fi-charcoal-700) !important;
+    margin-bottom: 0.35rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.04em !important;
+}
+
+/* Form group button area */
+#body-plain .form-group {
+    margin-top: 1.25rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+}
+
+/* Pill Login Button */
+#body-plain .btn-primary {
+    background: transparent !important;
+    border: 2px solid var(--fi-orange) !important;
+    border-radius: var(--fi-radius-pill) !important;
+    color: var(--fi-charcoal-800) !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 0.6rem 3rem !important;
+    transition: var(--fi-transition) !important;
+    box-shadow: none !important;
+    width: auto !important;
+    min-width: 140px !important;
+    display: inline-block !important;
+}
+
+#body-plain .btn-primary:hover,
+#body-plain .btn-primary:focus {
+    background: var(--fi-orange) !important;
+    color: var(--fi-white) !important;
+    box-shadow: 0 4px 15px rgba(241, 96, 33, 0.4) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Hide default horizontal rule and old Roberto Rosario copyright */
+#body-plain hr,
+#body-plain .content.login hr,
+#body-plain .content.login > p.small,
+#body-plain .content.login > p.text-center.small {
+    display: none !important;
+}
+
+/* Forgot password link below login button */
+#body-plain .content.login div.text-center {
+    text-align: left !important;
+    margin-top: 0.75rem !important;
+}
+
+#body-plain .content.login div.text-center a {
+    color: var(--fi-orange) !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+}
+
+#body-plain .content.login div.text-center a:hover {
+    text-decoration: underline !important;
+}
+
+/* Official Falcon-i Footer below Login */
+.falcon-official-footer {
+    margin-top: 2rem !important;
+}
+
+.falcon-official-footer p {
+    color: var(--fi-charcoal-600) !important;
+}
+
+.falcon-official-footer a {
+    color: var(--fi-orange) !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+}
+
+.falcon-official-footer a:hover {
+    text-decoration: underline !important;
+}
+
+/* ==========================================================================
+   APPLICATION NAVBAR / TOPBAR — White Header with falcon-i (1).png
+   ========================================================================== */
+.navbar.bg-primary,
+.navbar.navbar-dark.bg-primary,
+nav.navbar {
+    background: var(--fi-white) !important;
+    border-bottom: 2px solid var(--fi-gray-200) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05) !important;
+    padding: 0.35rem 1.25rem !important;
+    min-height: 60px !important;
+}
+
+.navbar .navbar-brand,
+.navbar .mayan-navbar-brand {
+    background: transparent !important;
+    color: var(--fi-charcoal-800) !important;
+    font-family: var(--fi-font-family) !important;
+    font-weight: 700 !important;
+    font-size: 1.15rem !important;
+    letter-spacing: -0.01em !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    padding: 0.4rem 0.75rem !important;
+    margin-right: 1.5rem !important;
+    transition: var(--fi-transition) !important;
+}
+
+.navbar .navbar-brand:hover,
+.navbar .mayan-navbar-brand:hover {
+    color: var(--fi-orange) !important;
+}
+
+.icon-mayan-edms-logo::before {
+    content: '' !important;
+    display: none !important;
+}
+
+.appearance-navbar-brand-logo {
+    display: none !important;
+}
+
+/* After-login Logo from falcon-i (1).png */
+.falcon-navbar-logo {
+    height: 42px !important;
+    width: auto !important;
+    vertical-align: middle !important;
+    transition: transform 0.25s ease !important;
+}
+
+.navbar .navbar-brand:hover .falcon-navbar-logo {
+    transform: scale(1.05);
+}
+
+.navbar-dark .navbar-nav .nav-link,
+.navbar .nav-link {
+    color: var(--fi-charcoal-700) !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    border-radius: var(--fi-radius-pill) !important;
+    padding: 0.45rem 1rem !important;
+    transition: var(--fi-transition) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar .nav-link:hover {
+    color: var(--fi-orange) !important;
+    background-color: var(--fi-orange-subtle) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar .nav-link.active {
+    color: var(--fi-white) !important;
+    background-color: var(--fi-orange) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--fi-gray-300) !important;
+    color: var(--fi-charcoal-800) !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(0.8);
+}
+
+.navbar .dropdown-menu {
+    background: var(--fi-white) !important;
+    border: 1px solid var(--fi-gray-200) !important;
+    border-radius: var(--fi-radius-lg) !important;
+    box-shadow: 0 10px 25px rgba(27, 27, 40, 0.14) !important;
+    padding: 0.5rem !important;
+    margin-top: 0.5rem !important;
+}
+
+.navbar .dropdown-item {
+    border-radius: var(--fi-radius-md) !important;
+    padding: 0.55rem 0.95rem !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    color: var(--fi-charcoal-700) !important;
+    transition: var(--fi-transition) !important;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    background-color: var(--fi-orange-subtle) !important;
+    color: var(--fi-orange) !important;
+}
+
+/* ==========================================================================
+   SIDEBAR / MAIN MENU — Midnight Slate (#1B1B28)
+   ========================================================================== */
+#menu-main {
+    background-color: var(--fi-sidebar-bg) !important;
+    border-right: none !important;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.12) !important;
+}
+
+#menu-main .offcanvas-header,
+.offcanvas-header.text-bg-primary {
+    background: var(--fi-charcoal-900) !important;
+    border-bottom: 2px solid var(--fi-charcoal-700) !important;
+    padding: 1rem 1.25rem !important;
+    color: var(--fi-white) !important;
+}
+
+#menu-main .offcanvas-body {
+    background-color: var(--fi-sidebar-bg) !important;
+    padding: 0 !important;
+}
+
+#menu-main-content {
+    background-color: var(--fi-sidebar-bg) !important;
+    padding: 0.75rem 0 !important;
+}
+
+#menu-main-content .nav-link,
+#menu-main-content a.list-group-item,
+#menu-main-content a {
+    color: rgba(255, 255, 255, 0.82) !important;
+    background-color: transparent !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    padding: 0.72rem 1.35rem !important;
+    border-left: 4px solid transparent !important;
+    transition: var(--fi-transition) !important;
+    display: flex !important;
+    align-items: center !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+
+#menu-main-content .nav-link:hover,
+#menu-main-content a.list-group-item:hover,
+#menu-main-content a:hover {
+    background-color: var(--fi-sidebar-hover) !important;
+    color: var(--fi-white) !important;
+    border-left-color: var(--fi-orange) !important;
+}
+
+#menu-main-content .nav-link.active,
+#menu-main-content a.list-group-item.active,
+#menu-main-content a.active {
+    background: linear-gradient(90deg, rgba(241, 96, 33, 0.25) 0%, rgba(241, 96, 33, 0.05) 100%) !important;
+    color: var(--fi-white) !important;
+    border-left-color: var(--fi-orange) !important;
+    font-weight: 700 !important;
+}
+
+#menu-main-content svg,
+#menu-main-content .fa,
+#menu-main-content .fas {
+    color: rgba(255, 255, 255, 0.75) !important;
+    margin-right: 0.75rem !important;
+    font-size: 1rem !important;
+    transition: color 0.2s ease !important;
+}
+
+#menu-main-content .nav-link:hover svg,
+#menu-main-content a:hover svg,
+#menu-main-content .nav-link.active svg,
+#menu-main-content a.active svg {
+    color: var(--fi-orange) !important;
+}
+
+/* --------------------------------------------------------------------------
+   SIDEBAR FOOTER (Left down corner):
+   Remove the 2 extra 'Falcon-i Pvt Ltd' paragraphs and keep only copyright!
+   -------------------------------------------------------------------------- */
+#main-menu-footer {
+    background-color: var(--fi-sidebar-bg) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 0.85rem 0.75rem !important;
+}
+
+#main-menu-footer p:not(:last-child) {
+    display: none !important;
+}
+
+#main-menu-footer p:last-child {
+    margin: 0 !important;
+    font-size: 0.78rem !important;
+    color: rgba(255, 255, 255, 0.55) !important;
+    text-align: center !important;
+}
+
+/* ==========================================================================
+   BUTTONS — Falcon-i Pill Action System
+   ========================================================================== */
+.btn {
+    border-radius: var(--fi-radius-pill) !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    padding: 0.5rem 1.35rem !important;
+    transition: var(--fi-transition) !important;
+    letter-spacing: 0.01em !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--fi-orange) 0%, var(--fi-orange-dark) 100%) !important;
+    border: none !important;
+    color: var(--fi-white) !important;
+    box-shadow: 0 4px 14px rgba(241, 96, 33, 0.35) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(135deg, var(--fi-orange-light) 0%, var(--fi-orange) 100%) !important;
+    color: var(--fi-white) !important;
+    box-shadow: 0 6px 18px rgba(241, 96, 33, 0.5) !important;
+    transform: translateY(-1px) !important;
+}
+
+.btn-outline-primary {
+    color: var(--fi-orange) !important;
+    border: 1.5px solid var(--fi-orange) !important;
+    background-color: transparent !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--fi-orange) !important;
+    color: var(--fi-white) !important;
+    box-shadow: 0 4px 14px rgba(241, 96, 33, 0.35) !important;
+}
+
+.btn-secondary {
+    background-color: var(--fi-charcoal-400) !important;
+    border: none !important;
+    color: var(--fi-white) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--fi-charcoal-500) !important;
+    color: var(--fi-white) !important;
+}
+
+.btn-success {
+    background-color: var(--fi-success) !important;
+    border-color: var(--fi-success) !important;
+    color: var(--fi-white) !important;
+}
+
+.btn-danger {
+    background-color: var(--fi-danger) !important;
+    border-color: var(--fi-danger) !important;
+    color: var(--fi-white) !important;
+}
+
+/* ==========================================================================
+   CARDS & DASHBOARDS
+   ========================================================================== */
+.card {
+    border: 1px solid var(--fi-gray-200) !important;
+    border-radius: var(--fi-radius-lg) !important;
+    box-shadow: 0 1px 3px rgba(27, 27, 40, 0.05) !important;
+    background-color: var(--fi-white) !important;
+    transition: var(--fi-transition) !important;
+}
+
+.card:hover {
+    box-shadow: 0 4px 14px rgba(27, 27, 40, 0.10) !important;
+}
+
+.card-header {
+    background-color: var(--fi-gray-50) !important;
+    border-bottom: 1px solid var(--fi-gray-200) !important;
+    font-weight: 700 !important;
+    font-size: 0.95rem !important;
+    color: var(--fi-charcoal-800) !important;
+    padding: 0.85rem 1.25rem !important;
+}
+
+.card-body {
+    padding: 1.25rem !important;
+}
+
+.card.border-primary {
+    border-color: var(--fi-orange) !important;
+}
+
+.appearance-btn-large-container .btn,
+.appearance-btn-large-container a.btn {
+    border-radius: var(--fi-radius-lg) !important;
+    font-weight: 600 !important;
+    border: 1px solid var(--fi-gray-200) !important;
+    box-shadow: 0 1px 3px rgba(27, 27, 40, 0.05) !important;
+    transition: var(--fi-transition) !important;
+}
+
+.appearance-btn-large-container .btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 14px rgba(27, 27, 40, 0.10) !important;
+    border-color: var(--fi-orange) !important;
+    color: var(--fi-orange) !important;
+}
+
+/* ==========================================================================
+   DATA TABLES (Document List, Cabinets, OCR, Users)
+   ========================================================================== */
+.table {
+    font-size: 0.875rem !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    background-color: var(--fi-white) !important;
+}
+
+.table thead th {
+    background: var(--fi-sidebar-bg) !important;
+    color: var(--fi-white) !important;
+    font-weight: 600 !important;
+    font-size: 0.8rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    padding: 0.8rem 1rem !important;
+    border-bottom: 2px solid var(--fi-orange) !important;
+    white-space: nowrap !important;
+}
+
+.table thead th a {
+    color: var(--fi-white) !important;
+    text-decoration: none !important;
+}
+
+.table thead th a:hover {
+    color: var(--fi-orange-light) !important;
+}
+
+.table tbody td {
+    padding: 0.72rem 1rem !important;
+    vertical-align: middle !important;
+    border-bottom: 1px solid var(--fi-gray-200) !important;
+    color: var(--fi-charcoal-700) !important;
+}
+
+.table tbody tr:hover td {
+    background-color: var(--fi-orange-subtle) !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) td {
+    background-color: rgba(248, 250, 252, 0.7) !important;
+}
+
+/* ==========================================================================
+   FORM CONTROLS (Upload, Metadata, Search)
+   ========================================================================== */
+.form-control,
+.form-select {
+    border: 1.5px solid var(--fi-gray-200) !important;
+    border-radius: var(--fi-radius-md) !important;
+    padding: 0.55rem 0.9rem !important;
+    font-size: 0.875rem !important;
+    color: var(--fi-charcoal-800) !important;
+    transition: var(--fi-transition) !important;
+    background-color: var(--fi-white) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--fi-orange) !important;
+    box-shadow: 0 0 0 3px var(--fi-orange-glow) !important;
+    outline: none !important;
+}
+
+.form-label,
+label {
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+    color: var(--fi-charcoal-700) !important;
+    margin-bottom: 0.35rem !important;
+}
+
+/* ==========================================================================
+   BADGES & PILLS
+   ========================================================================== */
+.badge {
+    border-radius: var(--fi-radius-pill) !important;
+    padding: 0.35rem 0.75rem !important;
+    font-weight: 600 !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.02em !important;
+}
+
+.badge.bg-primary,
+.badge.text-bg-primary {
+    background-color: var(--fi-orange) !important;
+    color: var(--fi-white) !important;
+}
+
+/* ==========================================================================
+   PAGINATION
+   ========================================================================== */
+.pagination .page-link {
+    color: var(--fi-charcoal-800) !important;
+    font-weight: 600 !important;
+    border: 1px solid var(--fi-gray-200) !important;
+    border-radius: var(--fi-radius-sm) !important;
+    margin: 0 2px !important;
+    padding: 0.4rem 0.8rem !important;
+    transition: var(--fi-transition) !important;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--fi-orange-subtle) !important;
+    color: var(--fi-orange) !important;
+    border-color: var(--fi-orange) !important;
+}
+
+.pagination .page-item.active .page-link {
+    background: linear-gradient(135deg, var(--fi-orange) 0%, var(--fi-orange-dark) 100%) !important;
+    border-color: var(--fi-orange-dark) !important;
+    color: var(--fi-white) !important;
+}
+
+/* ==========================================================================
+   LINKS & HEADINGS
+   ========================================================================== */
+a {
+    color: var(--fi-orange) !important;
+    transition: var(--fi-transition) !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    color: var(--fi-orange-hover) !important;
+    text-decoration: underline !important;
+}
+
+#mayan-appearance-title-text,
+.appearance-title {
+    font-weight: 700 !important;
+    color: var(--fi-charcoal-800) !important;
+    font-size: 1.35rem !important;
+    letter-spacing: -0.02em !important;
+}
+
+/* ==========================================================================
+   ALERTS
+   ========================================================================== */
+.alert {
+    border-radius: var(--fi-radius-md) !important;
+    border: none !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    box-shadow: 0 1px 3px rgba(27, 27, 40, 0.05) !important;
+}
+
+.alert-primary {
+    background-color: var(--fi-orange-subtle) !important;
+    color: var(--fi-charcoal-800) !important;
+    border-left: 4px solid var(--fi-orange) !important;
+}
+
+/* ==========================================================================
+   MODALS
+   ========================================================================== */
+.modal-content {
+    border-radius: var(--fi-radius-lg) !important;
+    border: 1px solid var(--fi-gray-200) !important;
+    box-shadow: 0 20px 45px rgba(27, 27, 40, 0.22) !important;
+    overflow: hidden !important;
+}
+
+.modal-header {
+    background: var(--fi-sidebar-bg) !important;
+    color: var(--fi-white) !important;
+    border-bottom: 3px solid var(--fi-orange) !important;
+    padding: 0.95rem 1.35rem !important;
+}
+
+.modal-header .modal-title {
+    font-weight: 700 !important;
+    font-size: 1.05rem !important;
+    color: var(--fi-white) !important;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1) !important;
+}
+
+/* ==========================================================================
+   TOPBAR BADGE
+   ========================================================================== */
+.falcon-topbar-indicator {
+    display: none !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 991px) {
+    #body-plain .card-body {
+        flex-direction: column !important;
+        gap: 2rem !important;
+    }
+
+    #authentication-login-image-wrapper {
+        order: 2 !important;
+    }
+
+    #body-plain .content.login {
+        order: 1 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar.bg-primary {
+        padding: 0.25rem 0.75rem !important;
+    }
+
+    .falcon-navbar-logo {
+        height: 32px !important;
+    }
+
+    #body-plain {
+        padding: 1.5rem 0.75rem !important;
+    }
+
+    .falcon-crm-heading {
+        font-size: 1.75rem !important;
+    }
+}

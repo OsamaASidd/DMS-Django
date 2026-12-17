@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node_modules/
+.env
+config.yml
+media/
+document_storage/
+*.sqlite3
